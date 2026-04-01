@@ -1,0 +1,29 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+coverage/
+
+# Vite/Build
+dist/
+.build/
+
+# OS / Editor
+.DS_Store
+.vscode/
+.env
+
+# Logs
+logs/
+*.log
+
+# macOS
+*.DS_Store
+
+# npm
+package-lock.json
+
+# Other
+.idea/
+.vagrant/
